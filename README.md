@@ -45,7 +45,7 @@ The dataset used is the **Classic Models Sales Dataset**, which includes:
 - Sales show seasonal patterns across regions
 
 ## 📬 Contact
-If you have any feedback or suggestions, feel free to connect with me on LinkedIn.
+If you have any feedback or suggestions, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/sahil-nabi). 
 
 ---
 ⭐ If you like this project, don’t forget to star the repository!
